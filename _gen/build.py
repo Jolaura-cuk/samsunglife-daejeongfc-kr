@@ -61,7 +61,7 @@ def page(fn,title,desc,body):
 '''
     open(os.path.join(OUT,fn),'w').write(html)
 
-CTA='''<div class="wrap"><section class="cta cta2"><div class="cta-txt"><span class="cta-eb">JOIN SAMSUNG LIFE GFC</span><h2>지금 바로 삼성생명 GFC의<br class="pc"> 주인공이 되세요</h2><p>망설이는 순간에도 기회는 흘러갑니다. 당신의 잠재력을 믿고 도전하세요.</p></div><div class="cta-btns"><a class="cta-go" href="apply.html">지금 지원하기 <span aria-hidden="true">→</span></a><a class="cta-sub" href="briefing.html">직무설명회 신청</a></div></section></div>'''
+CTA='''<div class="wrap"><section class="cta cta2"><div class="cta-txt"><span class="cta-eb">JOIN SAMSUNG LIFE GFC</span><h2>지금 바로 삼성생명 GFC의<br class="pc"> 주인공이 되세요</h2><p>망설이는 순간에도 기회는 흘러갑니다. 당신의 잠재력을 믿고 도전하세요.</p></div><div class="cta-btns"><a class="cta-go" href="apply.html">지금 지원하기</a><a class="cta-sub" href="briefing.html">직무설명회 신청</a></div></section></div>'''
 def links(items):
     return '<div class="grid">'+''.join(f'<a class="card white" href="{h}"><h3>{t}</h3><p>{d}</p><span class="more">자세히 보기 →</span></a>' for h,t,d in items)+'</div>'
 

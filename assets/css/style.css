@@ -869,3 +869,4 @@ a.card.white:hover{box-shadow:0 16px 36px rgba(19,28,43,.12)!important;border-co
 .hero-bg .btn[class="btn btn-primary"]:hover{border-color:rgba(255,255,255,.6)!important}
 .edu-next{margin-top:72px;padding-top:56px;border-top:1px solid #DCE3EE}
 .edu-next .sec-head{margin-bottom:26px}
+.hero-bg .btns.hero-grid .btn:after{content:none!important;display:none!important}
