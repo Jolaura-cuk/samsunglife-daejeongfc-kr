@@ -4,7 +4,7 @@ _css=os.path.join(sys.argv[1] if len(sys.argv)>1 else '.','assets/css/style.css'
 import sys; OUT=sys.argv[1] if len(sys.argv)>1 else '.'
 # ---------------- education schedule (매달 이 EDU 블록만 바꾸면 됩니다)
 EDU={
- 'month':'12월','title':"'26.12월 GFC 입문과정 교육일정",'org':'충청법인지역단','updated':"'26. 11. 16(월) 기준",
+ 'month':'12월','title':"26.12월 GFC 입문과정 교육일정",'org':'충청법인지역단','updated':"26. 11. 16(월) 기준",
  'period':'채용기간 1~11일 (당월 15일 입문교육 시작) / 16~31일 (익월 1일 입문교육 시작)',
  'rows':[
   ('TS 및 서류마감','면접','~12/3(목)','',['제출 서류: 동의서, 초본, 통장사본, 경력증명서(3년 이상)','복장: 정장']),
@@ -18,7 +18,7 @@ EDU={
           '<b>생/손보 유경력자 추가서류</b>: 금융사고 이력이 기재된 보험회사 경력증명서 (직전 2년 한정 / 은행, 증권사 출신 제외)'],
 }
 EDU_NEXT=[{
- 'month':'1월','title':"'27.01월 GFC 입문과정 교육일정",'org':'충청법인지역단','updated':"'26. 12. 17(목) 기준",
+ 'month':'1월','title':"27.01월 GFC 입문과정 교육일정",'org':'충청법인지역단','updated':"26. 12. 17(목) 기준",
  'period':'채용기간 12.21 ~ 12.31 (2027.01.04 입문교육 시작)',
  'rows':[
   ('TS 및 서류마감','면접','~1/4(월)','',['제출 서류: 동의서, 초본, 통장사본, 경력증명서(3년 이상)','복장: 정장']),
@@ -326,9 +326,10 @@ def edu_block(E):
 def edu_html():
     notes=''.join(f'<li>{x}</li>' for x in EDU['notes'])
     nxt=''.join(f'''<div class="edu-next"><div class="sec-head"><span class="eyebrow">NEXT SCHEDULE</span><h2>{E['title'].replace("GFC",'<span class="c-blue">GFC</span>',1)}</h2><p>{E['org']} · {E['updated']}</p></div>{edu_block(E)}</div>''' for E in EDU_NEXT)
-    return f'''<section class="phero has-img" style="background-image:url(assets/img/eduh.jpg)"><div class="wrap"><span class="eyebrow">교육일정</span><h1>{EDU['title'].replace("GFC","<br>GFC",1)}</h1>
+    return f'''<section class="phero has-img" style="background-image:url(assets/img/eduh.jpg)"><div class="wrap"><span class="eyebrow">교육일정</span><h1>GFC 입문과정 교육일정</h1>
 <p>{EDU['org']}</p></div></section>
 <section class="sec"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">CURRENT SCHEDULE</span><h2>{EDU['title'].replace("GFC",'<span class="c-blue">GFC</span>',1)}</h2><p>{EDU['org']} · {EDU['updated']}</p></div>
 {edu_block(EDU)}
 {nxt}
 <ul class="edu-notes">{notes}</ul>
