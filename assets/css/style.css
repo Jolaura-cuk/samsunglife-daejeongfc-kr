@@ -852,3 +852,9 @@ a.card.white:hover{box-shadow:0 16px 36px rgba(19,28,43,.12)!important;border-co
 .tbl td{background:#fff!important;border:1px solid #E3E9F2!important;border-left:0!important;border-radius:0 14px 14px 0;color:#25324A;font-size:16px;font-weight:600}
 .tbl tr:hover td{background:#F5F8FE!important}
 @media (max-width:640px){.tbl th{border-radius:14px 14px 0 0;width:100%!important;padding:12px 18px!important}.tbl th:after{display:none}.tbl td{border-radius:0 0 14px 14px;border-left:1px solid #E3E9F2!important;padding:14px 18px!important}}
+/* .kr step label as large hologram */
+.steps:not(.comp) .step:before{font-size:52px!important;line-height:1!important;font-weight:900!important;letter-spacing:-.01em!important;margin:18px 0 0!important;color:#9DBEF8!important;opacity:.34;text-shadow:0 0 24px rgba(94,147,240,.55)!important;-webkit-text-stroke:0!important}
+.steps:not(.comp) .step:last-child:before{opacity:.5}
+@media(max-width:768px){.steps:not(.comp) .step:before{font-size:40px!important}}
+.steps:not(.biz):not(.comp) .step:before,.steps.biz .step:before{color:#9DBEF8!important;text-shadow:0 0 24px rgba(94,147,240,.55)!important}
+.steps:not(.biz):not(.comp) .step:last-child:before,.steps.biz .step:last-child:before{color:#9DBEF8!important}
