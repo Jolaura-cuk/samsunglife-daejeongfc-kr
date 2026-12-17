@@ -865,3 +865,5 @@ a.card.white:hover{box-shadow:0 16px 36px rgba(19,28,43,.12)!important;border-co
 .gnb .btn-apply:hover,form[data-form="직무설명회 신청"] button[type=submit]:hover{background:linear-gradient(135deg,#25324A,#1B2537)!important}
 .btn[class="btn btn-primary"]{background:linear-gradient(135deg,#1B2537,#131C2B)!important;color:#fff!important;border-color:#131C2B!important;box-shadow:0 10px 22px rgba(19,28,43,.22)!important}
 .btn[class="btn btn-primary"]:hover{background:linear-gradient(135deg,#25324A,#1B2537)!important}
+.hero-bg .btn[class="btn btn-primary"]{border:1px solid rgba(255,255,255,.28)!important;box-shadow:none!important}
+.hero-bg .btn[class="btn btn-primary"]:hover{border-color:rgba(255,255,255,.6)!important}

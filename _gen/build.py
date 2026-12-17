@@ -241,9 +241,9 @@ page('business.html',f'비즈니스 모델 | {T}','기업재무·퇴직연금·C
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>컨설팅 활동을 뒷받침하는 <span class="c-blue">영업지원 환경</span></h2></div>
 <div class="grid">
-<div class="card bgimg noimg"><h3>기업 정보 탐색</h3><p>CRETOP / KISLINE을 활용해 기업 정보를 확인하고 상담 준비에 활용할 수 있습니다.</p></div>
-<div class="card bgimg noimg"><h3>모바일 업무지원</h3><p>사랑ON을 통해 고객·계약 조회와 설계·청약 관련 업무를 지원합니다.</p></div>
-<div class="card bgimg noimg"><h3>기업분석보고서</h3><p>급여, 퇴직금, 가업승계, 배당 등 기업의 주요 주제를 정리하는 보고서 서비스를 활용할 수 있습니다.</p></div>
+<div class="card bgimg" style="--img:url(../img/sup1.jpg)"><h3>기업 정보 탐색</h3><p>CRETOP / KISLINE을 활용해 기업 정보를 확인하고 상담 준비에 활용할 수 있습니다.</p></div>
+<div class="card bgimg" style="--img:url(../img/sup2.jpg)"><h3>모바일 업무지원</h3><p>사랑ON을 통해 고객·계약 조회와 설계·청약 관련 업무를 지원합니다.</p></div>
+<div class="card bgimg" style="--img:url(../img/sup3.jpg)"><h3>기업분석보고서</h3><p>급여, 퇴직금, 가업승계, 배당 등 기업의 주요 주제를 정리하는 보고서 서비스를 활용할 수 있습니다.</p></div>
 </div></div></section>
 '''+CTA)
 
@@ -277,11 +277,11 @@ page('compensation.html',f'보상 &amp; 비전 | {T}','삼성생명 GFC의 소�
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>다양한 <span class="c-blue">활동지원제도</span></h2></div>
 <div class="grid g5">
-<div class="card bgimg al noimg"><h3>학자금</h3><p>13차월 이상 근속 및 150만 Club 이상 시 자녀 1명, 대학생 연 140만원</p></div>
-<div class="card bgimg al noimg"><h3>FC몰 포인트</h3><p>13차월 이상 및 30만 Club 이상 시 제휴사에서 활용 가능한 포인트 제공</p></div>
-<div class="card bgimg al noimg"><h3>명절 선물</h3><p>설, 추석 기념선물 이용 가능 포인트 지급</p></div>
-<div class="card bgimg al noimg"><h3>경조비</h3><p>가족 결혼, 사망 시 경조비 및 화환, 상조물품 지원 (전 GFC)</p></div>
-<div class="card bgimg al noimg"><h3>장기활동 축하금</h3><p>위촉 10/15/20/25/30/40년차 20~200만원</p></div>
+<div class="card bgimg al" style="--img:url(../img/w1.jpg)"><h3>학자금</h3><p>13차월 이상 근속 및 150만 Club 이상 시 자녀 1명, 대학생 연 140만원</p></div>
+<div class="card bgimg al" style="--img:url(../img/w2.jpg)"><h3>FC몰 포인트</h3><p>13차월 이상 및 30만 Club 이상 시 제휴사에서 활용 가능한 포인트 제공</p></div>
+<div class="card bgimg al" style="--img:url(../img/w3.jpg)"><h3>명절 선물</h3><p>설, 추석 기념선물 이용 가능 포인트 지급</p></div>
+<div class="card bgimg al" style="--img:url(../img/w4.jpg)"><h3>경조비</h3><p>가족 결혼, 사망 시 경조비 및 화환, 상조물품 지원 (전 GFC)</p></div>
+<div class="card bgimg al" style="--img:url(../img/w5.jpg)"><h3>장기활동 축하금</h3><p>위촉 10/15/20/25/30/40년차 20~200만원</p></div>
 </div></div></section>
 '''+CTA)
 
@@ -290,7 +290,7 @@ stories=[('한OO GFC','S은행 지점장 출신','1999년 5월 위촉 · 연도�
 ('김OO GFC','육군대령 전역','2011년 7월 위촉 · 연도상 5회 수상','국방대학교 교수, 지인소개 및 제조업 개척영업','신의 한 수 GFC, 인생의 2막을 멋지게 장식 중이다.'),
 ('맹OO GFC','GFC로 사회생활 시작','1993년 3월 위촉 · 연도상 30회 연속 수상','23~25년 삼성생명 최고영예 플래티넘 수상, 고졸로 인맥은 적었으나 컨설팅영업을 통해 시장개척','GFC가 된 것은, 제 인생 최고의 선택이었습니다.'),
 ('김OO GFC','S은행 IT직군 출신','2001년 4월 위촉 · 연도상 18회 수상','시장 개척을 통한 고객 발굴','오랜 시간 안정적인 성공을 꿈꾸려면, 같이 하고 함께 성장해야 한다!')]
-sc=''.join(f'<div class="card bgimg story noimg"><h3>{n} <small>({b})</small></h3><span class="lbl">{m}</span><p>{d}</p><p class="quote">“{q}”</p></div>' for i,(n,b,m,d,q) in enumerate(stories,1))
+sc=''.join(f'<div class="card bgimg story" style="--img:url(../img/s{i}.jpg)"><h3>{n} <small>({b})</small></h3><span class="lbl">{m}</span><p>{d}</p><p class="quote">“{q}”</p></div>' for i,(n,b,m,d,q) in enumerate(stories,1))
 page('success.html',f'성공스토리 | {T}','다양한 경력에서 출발한 선배 GFC들의 성공 사례와 커리어 패스.','''
 <section class="phero has-img" style="background-image:url(assets/img/succh.jpg)"><div class="wrap"><span class="eyebrow">성공스토리</span><h1>The Owner<br>당신의 선택이 곧 비전이 됩니다</h1>
 <p>미래를 주도하는 법인 컨설팅 동반자. 기업의 성공적인 경영과 행복을 이어주는 든든한 GFC, 당신이 바로 성공신화의 주인공입니다.</p></div></section>
