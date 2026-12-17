@@ -20,7 +20,7 @@ EDU={
 }
 EDU_NEXT=[]  # 다음 달 일정이 나오면 같은 형식의 dict를 여기에 추가
 # ---------------- 검색 등록 (네이버 서치어드바이저 소유확인 코드는 아래 한 줄만 바꾸면 됩니다)
-NAVER_VERIFY=''
+NAVER_VERIFY='55cdd4ab511a3e320244c182561c7417ac4da1fd'
 GOOGLE_VERIFY=''
 SITE='https://'+open(os.path.join(OUT,'CNAME')).read().strip()
 PAGES=[]
