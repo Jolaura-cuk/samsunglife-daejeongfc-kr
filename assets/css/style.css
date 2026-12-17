@@ -860,3 +860,8 @@ a.card.white:hover{box-shadow:0 16px 36px rgba(19,28,43,.12)!important;border-co
 .steps:not(.biz):not(.comp) .step:last-child:before,.steps.biz .step:last-child:before{color:#9DBEF8!important}
 .rise strong{min-width:158px;text-align:center;box-sizing:border-box}
 @media(max-width:768px){.rise strong{min-width:118px;padding:6px 8px}}
+/* navy buttons matching info labels */
+.gnb .btn-apply,form[data-form="직무설명회 신청"] button[type=submit]{background:linear-gradient(135deg,#1B2537,#131C2B)!important;color:#fff!important;border-color:#131C2B!important;box-shadow:0 10px 22px rgba(19,28,43,.22)!important}
+.gnb .btn-apply:hover,form[data-form="직무설명회 신청"] button[type=submit]:hover{background:linear-gradient(135deg,#25324A,#1B2537)!important}
+.btn[class="btn btn-primary"]{background:linear-gradient(135deg,#1B2537,#131C2B)!important;color:#fff!important;border-color:#131C2B!important;box-shadow:0 10px 22px rgba(19,28,43,.22)!important}
+.btn[class="btn btn-primary"]:hover{background:linear-gradient(135deg,#25324A,#1B2537)!important}
