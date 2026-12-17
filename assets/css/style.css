@@ -829,3 +829,8 @@ a.pcard:hover{box-shadow:0 14px 30px rgba(13,20,32,.25)}
 /* region card titles: larger + soft blue shadow & marker */
 .rcard strong{display:inline-block!important;align-self:flex-start;font-size:25px!important;font-weight:800!important;letter-spacing:-.03em;color:#131C2B!important;padding:0 4px;margin-left:-4px;background:linear-gradient(180deg,transparent 58%,rgba(157,190,248,.45) 58%,rgba(157,190,248,.45) 92%,transparent 92%);text-shadow:0 1px 0 #fff,0 6px 14px rgba(56,100,226,.28)}
 @media(max-width:768px){.rcard strong{font-size:21px!important}}
+/* CTA: white text on blue button, brighter GFC */
+.cta-go{color:#fff!important;border-radius:12px!important;box-shadow:0 12px 30px rgba(56,100,226,.4)!important}
+.cta-go span{background:#fff!important;color:#3864E2!important}
+.cta-sub{border-radius:12px!important}
+.cta.cta2:after{color:rgba(157,190,248,.16)!important}
