@@ -840,3 +840,6 @@ a.pcard:hover{box-shadow:0 14px 30px rgba(13,20,32,.25)}
 .cta-go:hover{background:#EEF3FD!important}
 .cta-go span{background:#3864E2!important;color:#fff!important}
 .cta-go{color:#3864E2!important}
+/* link cards: visible box by default (were white on white) */
+a.card.white{background:#fff!important;border:1px solid #DCE3EE!important;border-top:3px solid #3864E2!important;box-shadow:0 8px 24px rgba(19,28,43,.07)!important}
+a.card.white:hover{box-shadow:0 16px 36px rgba(19,28,43,.12)!important;border-color:#BFD0F2!important;border-top-color:#3864E2!important}
