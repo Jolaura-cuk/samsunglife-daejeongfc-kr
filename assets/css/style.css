@@ -821,3 +821,8 @@ a.pcard:hover{box-shadow:0 14px 30px rgba(13,20,32,.25)}
 .bizcard .bc-left{display:flex!important;flex-direction:column!important;justify-content:space-between!important;align-items:flex-start!important}
 .bizcard .bc-mdrt{margin-top:auto!important;width:104px!important}
 @media(max-width:640px){.bizcard .bc-left{flex-direction:row!important;align-items:flex-end!important}.bizcard .bc-mdrt{width:78px!important}}
+/* faint English watermark: light sky on dark cards (blue on navy was invisible) */
+.card.typo:after{color:#9DBEF8!important;opacity:.26!important}
+.steps.comp .step:after{color:#9DBEF8!important;opacity:.24!important}
+.card.lite:after{color:rgba(56,100,226,.16)!important}
+.cta.cta2:after{color:rgba(157,190,248,.12)!important}
