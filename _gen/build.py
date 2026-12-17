@@ -75,7 +75,7 @@ page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대
 <span class="eyebrow">YOUR EXPERIENCE, YOUR NEXT CAREER</span>
 <h1>금융전문가로서의 내일,<br><em>시작부터 달라야 합니다</em></h1>
 <p class="lead">당신이 쌓아온 경험과 커리어가 소중한 자산이 되는 곳, <b>삼성생명 GFC</b><br>최고의 환경에서 기업 재무 컨설턴트로 성장하십시오</p>
-<div class="btns hero-grid"><a class="btn btn-primary" href="apply.html?type=consult">상담 신청하기</a><a class="btn btn-line" href="briefing.html">직무설명회 신청</a><a class="btn btn-line" href="recruit.html">모집요강 보기</a><a class="btn btn-line" href="education.html">%%EDU_MONTH%% 교육일정 보기</a></div>
+<div class="btns hero-grid"><a class="btn btn-primary" href="apply.html?type=consult">상담 신청하기</a><a class="btn btn-line" href="briefing.html">직무설명회 신청</a><a class="btn btn-line" href="recruit.html">모집요강 보기</a><a class="btn btn-line" href="education.html">교육일정 보기</a></div>
 </div></div></section>
 <div class="stats-band"><div class="wrap hero-stats"><div class="grid">
 <div class="card"><span class="lbl">전체 월평균</span><strong class="big">508만원</strong></div>
@@ -335,7 +335,7 @@ def edu_html():
 <ul class="edu-notes">{notes}</ul>
 <div class="btns" style="justify-content:center;margin-top:28px"><a class="btn btn-primary" href="apply.html?type=consult">교육 입과 상담 신청</a><a class="btn btn-line" href="briefing.html">직무설명회 보기</a></div>
 </div></section>'''
-page('education.html',f'{EDU["month"]} 교육일정 | {T}','삼성생명 GFC 입문과정 교육일정 안내.',edu_html()+CTA)
+page('education.html',f"교육일정 | {T}",'삼성생명 GFC 입문과정 교육일정 안내.',edu_html()+CTA)
 
 # ---------------- briefing
 page('briefing.html',f'직무설명회 | {T}','삼성생명 GFC 직무설명회 일정 안내 및 참가 신청.','''
