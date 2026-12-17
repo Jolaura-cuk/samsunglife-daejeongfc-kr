@@ -843,3 +843,12 @@ a.pcard:hover{box-shadow:0 14px 30px rgba(13,20,32,.25)}
 /* link cards: visible box by default (were white on white) */
 a.card.white{background:#fff!important;border:1px solid #DCE3EE!important;border-top:3px solid #3864E2!important;box-shadow:0 8px 24px rgba(19,28,43,.07)!important}
 a.card.white:hover{box-shadow:0 16px 36px rgba(19,28,43,.12)!important;border-color:#BFD0F2!important;border-top-color:#3864E2!important}
+/* .tbl: designed rows (navy label chip + white row cards) */
+.tbl{border-collapse:separate!important;border-spacing:0 10px!important;background:none!important;border:0!important;border-top:0!important;overflow:visible!important;margin-top:-10px}
+.tbl tr{box-shadow:0 6px 18px rgba(19,28,43,.06);border-radius:14px}
+.tbl th,.tbl td{border-bottom:0!important;padding:20px 26px!important;vertical-align:middle!important}
+.tbl th{width:170px!important;background:linear-gradient(135deg,#1B2537,#131C2B)!important;color:#fff!important;font-size:16px;font-weight:800;letter-spacing:-.01em;border-radius:14px 0 0 14px;position:relative}
+.tbl th:after{content:"";position:absolute;right:0;top:22%;bottom:22%;width:3px;border-radius:3px;background:linear-gradient(180deg,#5E93F0,#BCD5FB)}
+.tbl td{background:#fff!important;border:1px solid #E3E9F2!important;border-left:0!important;border-radius:0 14px 14px 0;color:#25324A;font-size:16px;font-weight:600}
+.tbl tr:hover td{background:#F5F8FE!important}
+@media (max-width:640px){.tbl th{border-radius:14px 14px 0 0;width:100%!important;padding:12px 18px!important}.tbl th:after{display:none}.tbl td{border-radius:0 0 14px 14px;border-left:1px solid #E3E9F2!important;padding:14px 18px!important}}
