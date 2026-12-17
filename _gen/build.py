@@ -17,6 +17,17 @@ EDU={
           '<b>경력증명서</b>: 국민연금 가입내역서, 고용보험 내역서, 폐업신고서 등 사업장 및 경력 기간이 확인되는 서류',
           '<b>생/손보 유경력자 추가서류</b>: 금융사고 이력이 기재된 보험회사 경력증명서 (직전 2년 한정 / 은행, 증권사 출신 제외)'],
 }
+EDU_NEXT=[{
+ 'month':'1월','title':"'27.01월 GFC 입문과정 교육일정",'org':'충청법인지역단','updated':"'26. 12. 17(목) 기준",
+ 'period':'채용기간 12.21 ~ 12.31 (2027.01.04 입문교육 시작)',
+ 'rows':[
+  ('TS 및 서류마감','면접','~1/4(월)','',['제출 서류: 동의서, 초본, 통장사본, 경력증명서(3년 이상)','복장: 정장']),
+  ('등록 시험 (G0)','','1/5(화) ~ 1/13(수)','총 7일 · 등록시험 1/13(수) 예정 (변동 가능) · 10:00~17:00 (종료시간 인별 변동 가능)',['장소: 17층 교육장 (대전 둔산동 삼성생명빌딩)','대전권은 대중교통 이용, 타지역 교육생은 주차 가능','등록시험 시간은 미확정이며 교육 중 세부일정 공지']),
+  ('GTC 입문과정','출/퇴근 대면교육','1/14(목) ~ 1/29(금)','총 12일 · 09:30~17:00',['장소: 17층 교육장','대전권은 대중교통 이용, 타지역 교육생은 주차 가능']),
+  ('유경력 입문교육','','1월 7일, 21일','',['장소: 23층 세미나실 (대전 둔산동 삼성생명빌딩)','유경력 후보자만 입과 가능']),
+ ],
+ 'etc':[('RP테스트','단체보험, 법인명의 중심'),('F/T','Field Training을 통해 CM 주관 현장 코칭 및 평가'),('등록심사','좌식교육(GTC 입문과정), RP테스트, F/T 결과를 바탕으로 최종 등록 여부 심사')],
+}]
 def page(fn,title,desc,body):
     body=body.replace('%%EDU_MONTH%%',EDU['month'])
     import re as _re
@@ -305,17 +316,21 @@ page('success.html',f'성공스토리 | {T}','다양한 경력에서 출발한 �
 <div class="grid g4">'''+sc+'''</div></div></section>
 '''+CTA)
 
-def edu_html():
+def edu_block(E):
     r=''
-    for i,(a,a2,d,d2,items) in enumerate(EDU['rows'],1):
+    for i,(a,a2,d,d2,items) in enumerate(E['rows'],1):
         r+=f'<div class="edu-row"><div class="edu-no">{i:02d}</div><div class="edu-what"><h3>{a}</h3>'+(f'<span class="edu-sub">{a2}</span>' if a2 else '')+f'</div><div class="edu-when"><strong>{d}</strong>'+(f'<span>{d2}</span>' if d2 else '')+'</div><ul class="edu-items">'+''.join(f'<li>{x}</li>' for x in items)+'</ul></div>'
-    etc=''.join(f'<div class="edu-etc"><b>{k}</b><p>{v}</p></div>' for k,v in EDU['etc'])
+    etc=''.join(f'<div class="edu-etc"><b>{k}</b><p>{v}</p></div>' for k,v in E['etc'])
+    return f'''<div class="edu-top"><span class="edu-period">{E['period']}</span><span class="edu-pnote">※ 해당 월에 따라 시기가 조율될 수 있습니다.</span></div><div class="edu-list">{r}</div>
+<h3 class="edu-h">기타 과정</h3><div class="edu-etcs">{etc}</div>'''
+def edu_html():
     notes=''.join(f'<li>{x}</li>' for x in EDU['notes'])
+    nxt=''.join(f'''<div class="edu-next"><div class="sec-head"><span class="eyebrow">NEXT SCHEDULE</span><h2>{E['title'].replace("GFC",'<span class="c-blue">GFC</span>',1)}</h2><p>{E['org']} · {E['updated']}</p></div>{edu_block(E)}</div>''' for E in EDU_NEXT)
     return f'''<section class="phero has-img" style="background-image:url(assets/img/eduh.jpg)"><div class="wrap"><span class="eyebrow">교육일정</span><h1>{EDU['title'].replace("GFC","<br>GFC",1)}</h1>
 <p>{EDU['org']}</p></div></section>
 <section class="sec"><div class="wrap">
-<div class="edu-top"><span class="edu-period">{EDU['period']}</span><span class="edu-pnote">※ 해당 월에 따라 시기가 조율될 수 있습니다.</span></div><div class="edu-list">{r}</div>
-<h3 class="edu-h">기타 과정</h3><div class="edu-etcs">{etc}</div>
+{edu_block(EDU)}
+{nxt}
 <ul class="edu-notes">{notes}</ul>
 <div class="btns" style="justify-content:center;margin-top:28px"><a class="btn btn-primary" href="apply.html?type=consult">교육 입과 상담 신청</a><a class="btn btn-line" href="briefing.html">직무설명회 보기</a></div>
 </div></section>'''

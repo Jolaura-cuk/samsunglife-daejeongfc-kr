@@ -867,3 +867,5 @@ a.card.white:hover{box-shadow:0 16px 36px rgba(19,28,43,.12)!important;border-co
 .btn[class="btn btn-primary"]:hover{background:linear-gradient(135deg,#25324A,#1B2537)!important}
 .hero-bg .btn[class="btn btn-primary"]{border:1px solid rgba(255,255,255,.28)!important;box-shadow:none!important}
 .hero-bg .btn[class="btn btn-primary"]:hover{border-color:rgba(255,255,255,.6)!important}
+.edu-next{margin-top:72px;padding-top:56px;border-top:1px solid #DCE3EE}
+.edu-next .sec-head{margin-bottom:26px}
