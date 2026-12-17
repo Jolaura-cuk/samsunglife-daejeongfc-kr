@@ -231,7 +231,7 @@ page('business.html',f'비즈니스 모델 | {T}','기업재무·퇴직연금·C
 <div class="card bgimg al" style="--img:url(../img/b4.jpg)"><h3>개인보장 컨설팅</h3><p>CEO·임직원·가족의 보장과 재무 준비 과제를 함께 살펴봅니다.</p><ul class="chk"><li>가족보장</li><li>상속·증여 재원</li><li>가업승계</li><li>종업원 보장</li></ul></div>
 </div></div></section>
 
-<section class="sec"><div class="wrap"><div class="sec-head"><h2>기업의 상황을 이해하는 것에서 <span class="c-blue">컨설팅</span>은 시작됩니다</h2><p>기업의 과제는 하나가 아니라 서로 연결되어 있습니다. 기업의 운영 환경과 구성원의 변화에 따라 검토해야 할 주제도 달라지며, GFC는 개별 주제를 나열하기보다 현재 상황에 맞는 우선순위를 함께 정리합니다.</p></div>
+<section class="sec"><div class="wrap"><div class="sec-head"><h2>기업의 상황을 이해하는 것에서 <span class="c-blue">컨설팅</span>은 시작됩니다</h2><p>기업의 과제는 하나가 아니라 서로 연결되어 있습니다. 기업의 운영 환경과 구성원의 변화에 따라 검토해야 할 주제도 달라지며,<br class="pc"> GFC는 개별 주제를 나열하기보다 현재 상황에 맞는 우선순위를 함께 정리합니다.</p></div>
 <div class="steps biz">
 <div class="step"><h3>기업 현황 이해</h3><p>기업, CEO, 임직원의 현재 상황과 검토가 필요한 주제를 함께 살펴봅니다.</p></div>
 <div class="step"><h3>우선 과제 설정</h3><p>보장, 퇴직연금, CEO 관련 준비, 개인보장 등 현재 우선순위를 정리합니다.</p></div>
