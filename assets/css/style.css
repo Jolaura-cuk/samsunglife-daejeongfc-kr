@@ -858,3 +858,5 @@ a.card.white:hover{box-shadow:0 16px 36px rgba(19,28,43,.12)!important;border-co
 @media(max-width:768px){.steps:not(.comp) .step:before{font-size:40px!important}}
 .steps:not(.biz):not(.comp) .step:before,.steps.biz .step:before{color:#9DBEF8!important;text-shadow:0 0 24px rgba(94,147,240,.55)!important}
 .steps:not(.biz):not(.comp) .step:last-child:before,.steps.biz .step:last-child:before{color:#9DBEF8!important}
+.rise strong{min-width:158px;text-align:center;box-sizing:border-box}
+@media(max-width:768px){.rise strong{min-width:118px;padding:6px 8px}}
