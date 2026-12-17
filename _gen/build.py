@@ -31,7 +31,8 @@ def page(fn,title,desc,body):
 <meta property="og:url" content="{url}">
 <meta property="og:site_name" content="삼성생명 GFC 채용">
 <meta property="og:image" content="{SITE}/assets/img/hero.jpg">
-<meta property="og:locale" content="ko_KR">'''
+<meta property="og:locale" content="ko_KR">
+<meta name="keywords" content="삼성생명 GFC 채용, 삼성생명 대전 GFC 채용, 삼성생명 대전GFC, 대전삼성법인지점, 기업재무컨설턴트, 법인컨설턴트, GFC 모집">'''
     if NAVER_VERIFY: seo+=f'\n<meta name="naver-site-verification" content="{NAVER_VERIFY}">'
     if GOOGLE_VERIFY: seo+=f'\n<meta name="google-site-verification" content="{GOOGLE_VERIFY}">'
     body=body.replace('%%EDU_MONTH%%',EDU['month'])
@@ -71,7 +72,7 @@ CTA='''<div class="wrap"><section class="cta cta2"><div class="cta-txt"><span cl
 def links(items):
     return '<div class="grid">'+''.join(f'<a class="card white" href="{h}"><h3>{t}</h3><p>{d}</p><span class="more">자세히 보기 →</span></a>' for h,t,d in items)+'</div>'
 
-T='삼성생명 GFC 채용'
+T='삼성생명 대전 GFC 채용'
 def pcards(items):
     return '<div class="grid">'+''.join(f'<a class="pcard" href="{h}"><div class="pimg" style="background-image:url(assets/img/{img})"></div><div class="pbody"><h3>{t}</h3><p>{d}</p><span class="more">자세히 보기 →</span></div></a>' for h,img,t,d in items)+'</div>'
 # ---------------- index
