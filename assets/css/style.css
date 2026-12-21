@@ -880,24 +880,24 @@ a.card.white:hover{box-shadow:0 16px 36px rgba(19,28,43,.12)!important;border-co
 @media (max-width:640px){.tbl td{border-left:1px solid #E3E9F2!important}}
 /* process steps: subtle photo backgrounds */
 .steps:not(.biz):not(.comp) .step{background-size:cover!important;background-position:center 20%!important;background-repeat:no-repeat!important}
-.steps:not(.biz):not(.comp) .step:nth-child(1){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p1.jpg?v=1797816403)!important}
-.steps:not(.biz):not(.comp) .step:nth-child(2){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p2.jpg?v=1797816403)!important}
-.steps:not(.biz):not(.comp) .step:nth-child(3){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p3.jpg?v=1797816403)!important}
-.steps:not(.biz):not(.comp) .step:nth-child(4){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p4.jpg?v=1797816403)!important}
+.steps:not(.biz):not(.comp) .step:nth-child(1){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p1.jpg?v=1797817099)!important}
+.steps:not(.biz):not(.comp) .step:nth-child(2){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p2.jpg?v=1797817099)!important}
+.steps:not(.biz):not(.comp) .step:nth-child(3){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p3.jpg?v=1797817099)!important}
+.steps:not(.biz):not(.comp) .step:nth-child(4){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p4.jpg?v=1797817099)!important}
 .steps:not(.biz):not(.comp) .step:before{opacity:1!important;color:#fff!important;text-shadow:0 4px 18px rgba(0,0,0,.35)!important}
 .steps:not(.biz):not(.comp) .step:last-child:before{opacity:1!important;color:#F2C14E!important}
 /* compensation steps: ad-style photo backgrounds */
 .steps.comp .step{background-size:cover!important;background-position:center 30%!important;background-repeat:no-repeat!important}
-.steps.comp .step:nth-child(1){background-image:linear-gradient(180deg,rgba(19,28,43,.55),rgba(13,20,32,.9)),url(../img/cv1.jpg?v=1797816403)!important}
-.steps.comp .step:nth-child(3){background-image:linear-gradient(180deg,rgba(19,28,43,.55),rgba(13,20,32,.9)),url(../img/cv2.jpg?v=1797816403)!important}
-.steps.comp .step:nth-child(5){background-image:linear-gradient(180deg,rgba(19,28,43,.5),rgba(13,20,32,.9)),url(../img/cv3.jpg?v=1797816403)!important}
+.steps.comp .step:nth-child(1){background-image:linear-gradient(180deg,rgba(19,28,43,.55),rgba(13,20,32,.9)),url(../img/cv1.jpg?v=1797817099)!important}
+.steps.comp .step:nth-child(3){background-image:linear-gradient(180deg,rgba(19,28,43,.55),rgba(13,20,32,.9)),url(../img/cv2.jpg?v=1797817099)!important}
+.steps.comp .step:nth-child(5){background-image:linear-gradient(180deg,rgba(19,28,43,.5),rgba(13,20,32,.9)),url(../img/cv3.jpg?v=1797817099)!important}
 .steps.comp .step:nth-child(1){background-position:center 72%!important}
 .steps.comp .step:nth-child(3){background-position:center 75%!important}
 .steps.comp .step:nth-child(5){background-position:center 62%!important}
 .steps.comp .step:nth-child(1),.steps.comp .step:nth-child(3),.steps.comp .step:nth-child(5){background-image:var(--cvimg)!important}
-.steps.comp .step:nth-child(1){--cvimg:linear-gradient(180deg,rgba(19,28,43,.35),rgba(13,20,32,.88)),url(../img/cv1.jpg?v=1797816403)}
-.steps.comp .step:nth-child(3){--cvimg:linear-gradient(180deg,rgba(19,28,43,.35),rgba(13,20,32,.88)),url(../img/cv2.jpg?v=1797816403)}
-.steps.comp .step:nth-child(5){--cvimg:linear-gradient(180deg,rgba(19,28,43,.3),rgba(13,20,32,.88)),url(../img/cv3.jpg?v=1797816403)}
+.steps.comp .step:nth-child(1){--cvimg:linear-gradient(180deg,rgba(19,28,43,.35),rgba(13,20,32,.88)),url(../img/cv1.jpg?v=1797817099)}
+.steps.comp .step:nth-child(3){--cvimg:linear-gradient(180deg,rgba(19,28,43,.35),rgba(13,20,32,.88)),url(../img/cv2.jpg?v=1797817099)}
+.steps.comp .step:nth-child(5){--cvimg:linear-gradient(180deg,rgba(19,28,43,.3),rgba(13,20,32,.88)),url(../img/cv3.jpg?v=1797817099)}
 .steps.comp .step:nth-child(5){background-position:center 40%!important}
 .steps.comp .step:nth-child(3){background-position:center 62%!important}
 /* 수수료 지폐 묶음 그래프 */
@@ -910,3 +910,7 @@ a.card.white:hover{box-shadow:0 16px 36px rgba(19,28,43,.12)!important;border-co
 .fee .rise strong{background:none!important;padding:0!important;min-width:0!important;color:#D9A326!important;font-size:34px!important;font-weight:700!important;line-height:1.2;letter-spacing:-.02em;white-space:nowrap}
 .fee .rise em{font-style:normal;font-size:17px!important;font-weight:600!important;color:#131C2B!important;margin-top:2px!important}
 @media(max-width:768px){.fee .rise{flex-basis:110px!important}.fee .rise strong{font-size:24px!important}.fee .rise em{font-size:14px!important}.fee .rise .rise-k{font-size:12px}}
+
+/* FAQ: 열린 답변만 퍼스널 컬러 반투명 박스 (12/21) */
+.faq details[open]{border-color:rgba(56,100,226,.55)!important}
+.faq details[open] .a{background:rgba(56,100,226,.07);margin:0 20px 20px 20px;padding:18px 22px 18px 30px;border-radius:12px;color:var(--ink)}
