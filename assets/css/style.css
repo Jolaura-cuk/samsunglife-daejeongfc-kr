@@ -880,24 +880,24 @@ a.card.white:hover{box-shadow:0 16px 36px rgba(19,28,43,.12)!important;border-co
 @media (max-width:640px){.tbl td{border-left:1px solid #E3E9F2!important}}
 /* process steps: subtle photo backgrounds */
 .steps:not(.biz):not(.comp) .step{background-size:cover!important;background-position:center 20%!important;background-repeat:no-repeat!important}
-.steps:not(.biz):not(.comp) .step:nth-child(1){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p1.jpg?v=1798066356)!important}
-.steps:not(.biz):not(.comp) .step:nth-child(2){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p2.jpg?v=1798066356)!important}
-.steps:not(.biz):not(.comp) .step:nth-child(3){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p3.jpg?v=1798066356)!important}
-.steps:not(.biz):not(.comp) .step:nth-child(4){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p4.jpg?v=1798066356)!important}
+.steps:not(.biz):not(.comp) .step:nth-child(1){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p1.jpg?v=1798066998)!important}
+.steps:not(.biz):not(.comp) .step:nth-child(2){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p2.jpg?v=1798066998)!important}
+.steps:not(.biz):not(.comp) .step:nth-child(3){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p3.jpg?v=1798066998)!important}
+.steps:not(.biz):not(.comp) .step:nth-child(4){background-image:linear-gradient(180deg,rgba(19,28,43,.62),rgba(19,28,43,.86)),url(../img/p4.jpg?v=1798066998)!important}
 .steps:not(.biz):not(.comp) .step:before{opacity:1!important;color:#fff!important;text-shadow:0 4px 18px rgba(0,0,0,.35)!important}
 .steps:not(.biz):not(.comp) .step:last-child:before{opacity:1!important;color:#F2C14E!important}
 /* compensation steps: ad-style photo backgrounds */
 .steps.comp .step{background-size:cover!important;background-position:center 30%!important;background-repeat:no-repeat!important}
-.steps.comp .step:nth-child(1){background-image:linear-gradient(180deg,rgba(19,28,43,.55),rgba(13,20,32,.9)),url(../img/cv1.jpg?v=1798066356)!important}
-.steps.comp .step:nth-child(3){background-image:linear-gradient(180deg,rgba(19,28,43,.55),rgba(13,20,32,.9)),url(../img/cv2.jpg?v=1798066356)!important}
-.steps.comp .step:nth-child(5){background-image:linear-gradient(180deg,rgba(19,28,43,.5),rgba(13,20,32,.9)),url(../img/cv3.jpg?v=1798066356)!important}
+.steps.comp .step:nth-child(1){background-image:linear-gradient(180deg,rgba(19,28,43,.55),rgba(13,20,32,.9)),url(../img/cv1.jpg?v=1798066998)!important}
+.steps.comp .step:nth-child(3){background-image:linear-gradient(180deg,rgba(19,28,43,.55),rgba(13,20,32,.9)),url(../img/cv2.jpg?v=1798066998)!important}
+.steps.comp .step:nth-child(5){background-image:linear-gradient(180deg,rgba(19,28,43,.5),rgba(13,20,32,.9)),url(../img/cv3.jpg?v=1798066998)!important}
 .steps.comp .step:nth-child(1){background-position:center 72%!important}
 .steps.comp .step:nth-child(3){background-position:center 75%!important}
 .steps.comp .step:nth-child(5){background-position:center 62%!important}
 .steps.comp .step:nth-child(1),.steps.comp .step:nth-child(3),.steps.comp .step:nth-child(5){background-image:var(--cvimg)!important}
-.steps.comp .step:nth-child(1){--cvimg:linear-gradient(180deg,rgba(19,28,43,.35),rgba(13,20,32,.88)),url(../img/cv1.jpg?v=1798066356)}
-.steps.comp .step:nth-child(3){--cvimg:linear-gradient(180deg,rgba(19,28,43,.35),rgba(13,20,32,.88)),url(../img/cv2.jpg?v=1798066356)}
-.steps.comp .step:nth-child(5){--cvimg:linear-gradient(180deg,rgba(19,28,43,.3),rgba(13,20,32,.88)),url(../img/cv3.jpg?v=1798066356)}
+.steps.comp .step:nth-child(1){--cvimg:linear-gradient(180deg,rgba(19,28,43,.35),rgba(13,20,32,.88)),url(../img/cv1.jpg?v=1798066998)}
+.steps.comp .step:nth-child(3){--cvimg:linear-gradient(180deg,rgba(19,28,43,.35),rgba(13,20,32,.88)),url(../img/cv2.jpg?v=1798066998)}
+.steps.comp .step:nth-child(5){--cvimg:linear-gradient(180deg,rgba(19,28,43,.3),rgba(13,20,32,.88)),url(../img/cv3.jpg?v=1798066998)}
 .steps.comp .step:nth-child(5){background-position:center 40%!important}
 .steps.comp .step:nth-child(3){background-position:center 62%!important}
 /* 수수료 지폐 묶음 그래프 */
@@ -914,29 +914,32 @@ a.card.white:hover{box-shadow:0 16px 36px rgba(19,28,43,.12)!important;border-co
 /* FAQ: 열린 답변만 퍼스널 컬러 반투명 박스 (12/21) */
 .faq details[open]{border-color:rgba(56,100,226,.55)!important}
 .faq details[open] .a{background:rgba(56,100,226,.07);margin:0 20px 20px 20px;padding:18px 22px 18px 30px;border-radius:12px;color:var(--ink)}
-/* NEW CAREER 명함 카드 (.kr 퍼스널 컬러) */
-.nc-card{position:relative;aspect-ratio:1.26/1;max-width:560px;border-radius:28px;background:linear-gradient(160deg,#EEF3FC,#E2EBFA);overflow:hidden}
-.nc-back{position:absolute;left:5%;top:17%;width:76%;height:55%;border-radius:16px;background:linear-gradient(120deg,#131C2B 0%,#24396E 45%,#3864E2 100%);transform:rotate(-4deg);box-shadow:0 24px 50px rgba(19,28,43,.28)}
-.nc-back:after{content:"";position:absolute;inset:0;border-radius:16px;background:radial-gradient(circle at 85% 15%,rgba(188,213,251,.35),transparent 55%)}
-.nc-front{position:absolute;left:17%;top:30%;width:76%;min-height:52%;box-sizing:border-box;background:#fff;border-radius:12px;padding:5% 5.5% 6%;box-shadow:0 28px 60px rgba(19,28,43,.22);display:flex;flex-direction:column;overflow:hidden}
-.nc-front:after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#131C2B,#3864E2,#BCD5FB)}
-.nc-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px}
-.nc-logo{width:112px;height:auto}.nc-mdrt{width:52px;height:auto}
-.nc-org{font-size:11.5px;color:#5A6888;letter-spacing:.02em}
-.nc-nm{display:flex;align-items:baseline;gap:10px;margin:4px 0 2px}.nc-nm strong{font-size:27px;font-weight:700;color:#131C2B;letter-spacing:.12em}.nc-nm em{font-style:normal;font-size:13px;font-weight:600;color:#3864E2}
-.nc-en{font-size:9.5px;letter-spacing:.24em;color:#8E9DBD;padding-bottom:12px;border-bottom:1px solid #E3E9F2;margin-bottom:12px}
-.nc-info{display:flex;gap:28px;flex-wrap:wrap}
-.nc-front small{display:block;font-size:9px;font-weight:700;letter-spacing:.2em;color:#3864E2;margin-bottom:3px}
-.nc-info a{font-size:14px;font-weight:600;color:#131C2B;text-decoration:none}
-.nc-off{margin-top:10px}.nc-off span{font-size:11.5px;color:#4a5468}
-@media(max-width:640px){.nc-card{aspect-ratio:auto;min-height:360px}.nc-front{left:8%;width:86%;top:24%}.nc-back{left:3%;width:84%}.nc-nm strong{font-size:23px}.nc-info{gap:14px}.nc-info a{font-size:13px}}
-.nc-card{aspect-ratio:1.12/1}.nc-back{top:12%;height:56%}.nc-front{top:25%;bottom:auto}.nc-off span{white-space:normal}
-/* NEW CAREER 명함 M3안: 세로 도시전망 카드 + 가로 명함 */
-.nc-card{aspect-ratio:1.25/1!important;background:linear-gradient(135deg,#F1F5FD 0%,#DFE8F8 100%)!important}
-.nc-back{left:5%!important;top:3%!important;width:45%!important;height:92%!important;transform:none!important;border-radius:16px!important;background:linear-gradient(170deg,rgba(19,28,43,.55) 0%,rgba(36,57,110,.45) 45%,rgba(56,100,226,.80) 100%),url(../img/faqh.jpg?v=1798066356) 78% center/cover!important;box-shadow:0 30px 60px -20px rgba(19,28,43,.5)!important;padding:7% 7%;box-sizing:border-box;display:flex;flex-direction:column;gap:16px}
-.nc-back:after{display:none}
-.nc-blogo{width:62%;max-width:150px;height:auto;filter:brightness(0) invert(1)}
-.nc-ben{color:rgba(255,255,255,.85);font-size:10px;letter-spacing:.32em;line-height:1.9;font-weight:600}
-.nc-front{left:26%!important;top:32%!important;width:70%!important}
-@media(max-width:640px){.nc-card{aspect-ratio:auto!important;min-height:380px}.nc-back{width:55%!important}.nc-front{left:10%!important;width:86%!important;top:34%!important}.nc-ben{font-size:8px}}
-.nc-card{aspect-ratio:1.1/1!important}.nc-front{top:30%!important}.nc-back{background-position:center,96% center!important}
+/* NEW CAREER 명함 (.net 기준 크기, .kr 컬러) */
+.nc-card{position:relative;display:flex;align-items:center;justify-content:center;border-radius:28px;min-height:440px;background:linear-gradient(135deg,#F1F5FD,#DFE8F8);overflow:hidden}
+.nc-card .ec-back{position:absolute;width:416px;aspect-ratio:1.58/1;border-radius:12px;background:linear-gradient(135deg,#131C2B 0%,#24396E 50%,#3864E2 100%);transform:translate(-40px,-34px) rotate(-5deg);box-shadow:0 24px 50px rgba(19,28,43,.28)}
+.nc-card .ec{position:relative;width:416px;aspect-ratio:1.58/1;background:#fff;border-radius:12px;padding:22px 28px 24px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden;transform:translate(26px,30px);color:#131C2B;box-shadow:0 2px 6px rgba(19,28,43,.08),0 28px 60px rgba(19,28,43,.22)}
+.nc-card .ec:after{content:"";position:absolute;right:-50px;top:-70px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(56,100,226,.08),rgba(56,100,226,0) 70%);pointer-events:none}
+.nc-card .ec-bar{position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#131C2B,#3864E2 55%,#BCD5FB)}
+.nc-card .ec-top{display:flex;justify-content:space-between;align-items:flex-start}
+.nc-card .ec-logo{height:31px;width:auto}.nc-card .ec-mdrt{height:52px;width:auto;margin-top:-5px}
+.nc-card .ec-mid{margin-top:auto}
+.nc-card .ec-org{display:block;font-size:10px;color:#5B6478;margin-bottom:4px}
+.nc-card .ec-nm{display:flex;align-items:baseline;gap:8px}.nc-card .ec-nm strong{font-size:24px;font-weight:700;letter-spacing:.12em}.nc-card .ec-nm span{font-size:11.5px;font-weight:600;color:#3864E2}
+.nc-card .ec-en{display:block;font-size:8.5px;letter-spacing:.22em;color:#9AA3B5;margin-top:3px}
+.nc-card .ec-bot{margin-top:11px;padding-top:10px;border-top:1px solid #E3E9F2;display:grid;grid-template-columns:auto 1fr;column-gap:22px;row-gap:5px}
+.nc-card .ec-bot em{display:block;font-style:normal;font-size:7.5px;letter-spacing:.2em;color:#3864E2;font-weight:700;margin-bottom:1px}
+.nc-card .ec-bot a{font-weight:600;font-size:11.5px;color:#131C2B;text-decoration:none}
+.nc-card .ec-ad{grid-column:1/-1;color:#4A5468;font-size:10px}
+@media (max-width:640px){.nc-card{min-height:300px}.nc-card .ec,.nc-card .ec-back{width:300px}.nc-card .ec{padding:16px 20px 18px;transform:translate(14px,18px)}.nc-card .ec-back{transform:translate(-22px,-20px) rotate(-5deg)}
+.nc-card .ec-logo{height:22px}.nc-card .ec-mdrt{height:38px}.nc-card .ec-nm strong{font-size:18px}.nc-card .ec-org,.nc-card .ec-ad{font-size:8px}.nc-card .ec-bot a{font-size:9px}.nc-card .ec-bot{margin-top:7px;padding-top:7px;column-gap:14px}.nc-card .ec-en{font-size:7px}}
+.nc-card .ec-bot em,.nc-card .ec-bot a,.nc-card .ec-bot span{line-height:1.3;margin:0;padding:0}.nc-card .ec-bot a{display:block}
+@media (max-width:640px){.nc-card .ec{aspect-ratio:auto;min-height:190px}.nc-card .ec-ad{font-size:8px}}
+/* NEW CAREER 명함 M3안 (.net 틸): 세로 카드(창밖 도심 사진) + 가로 명함 */
+.nc-card{background:linear-gradient(135deg,#F1F5FD 0%,#DFE8F8 100%)!important}
+.nc-card:before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(188,213,251,.30),rgba(188,213,251,0) 65%);pointer-events:none}
+.nc-card:after{content:"";position:absolute;width:460px;height:460px;left:-160px;bottom:-200px;border-radius:50%;background:radial-gradient(circle,rgba(56,100,226,.20),rgba(56,100,226,0) 65%);pointer-events:none}
+.nc-card .ec-back{width:250px!important;aspect-ratio:1/1.58!important;transform:translate(-120px,-10px)!important;background:linear-gradient(170deg,rgba(19,28,43,.55) 0%,rgba(36,57,110,.40) 45%,rgba(19,28,43,.88) 100%),url(../img/faqh.jpg?v=1798066998) 88% center/cover!important;box-shadow:0 30px 60px -20px rgba(19,28,43,.45)!important;display:flex;flex-direction:column;justify-content:flex-start;gap:18px;padding:26px 30px;box-sizing:border-box;overflow:hidden}
+.nc-card .ec-back:before{content:"";position:relative;z-index:1;width:120px;height:36px;background:url(../img/logo-sfn.png?v=1798066998) left center/contain no-repeat;filter:brightness(0) invert(1)}
+.nc-card .ec-back:after{content:"GROUP FINANCIAL\A CONSULTANT";white-space:pre;position:relative;z-index:1;color:rgba(255,255,255,.85);font-size:9px;letter-spacing:.32em;line-height:1.8;font-weight:600}
+.nc-card .ec{z-index:2;transform:translate(60px,40px) scale(.92)!important}
+@media (max-width:640px){.nc-card{min-height:360px}.nc-card .ec-back{width:170px!important;transform:translate(-80px,-40px)!important;padding:16px 18px;gap:8px}.nc-card .ec-back:before{width:90px;height:26px}.nc-card .ec-back:after{font-size:7px}.nc-card .ec{transform:translate(30px,40px) scale(.92)!important}}
